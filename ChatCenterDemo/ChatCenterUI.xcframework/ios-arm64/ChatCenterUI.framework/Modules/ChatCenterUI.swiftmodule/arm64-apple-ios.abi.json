@@ -99179,7 +99179,7 @@
     {
       "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Data Providers\/CCRestDataProvider.swift",
       "kind": "BooleanLiteral",
-      "offset": 12694,
+      "offset": 12827,
       "length": 4,
       "value": "true"
     },
@@ -99683,7 +99683,7 @@
     {
       "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Data Providers\/CCWebSocketDataProvider+WebSocket.swift",
       "kind": "BooleanLiteral",
-      "offset": 16151,
+      "offset": 16546,
       "length": 5,
       "value": "false"
     },
@@ -100235,15 +100235,29 @@
     },
     {
       "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Data Providers\/Networking\/RequestUtils.swift",
+      "kind": "Array",
+      "offset": 713,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Data Providers\/Networking\/RequestUtils.swift",
+      "kind": "Array",
+      "offset": 2748,
+      "length": 156,
+      "value": "[\"X-Client-Token\", \"X-Ext-Client-ID\", \"X-Header-Encoding\", \"Authorization\", \"Cookie\", \"X-Auth-Schema\"]"
+    },
+    {
+      "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Data Providers\/Networking\/RequestUtils.swift",
       "kind": "StringLiteral",
-      "offset": 1937,
+      "offset": 5534,
       "length": 15,
       "value": "\"Authorization\""
     },
     {
       "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Data Providers\/Networking\/RequestUtils.swift",
       "kind": "StringLiteral",
-      "offset": 2002,
+      "offset": 5599,
       "length": 15,
       "value": "\"X-Auth-Schema\""
     },
@@ -100420,7 +100434,7 @@
       "kind": "StringLiteral",
       "offset": 2251,
       "length": 8,
-      "value": "\"5.14.0\""
+      "value": "\"5.14.1\""
     },
     {
       "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/API\/ChatCenterUISDK.swift",
@@ -100438,15 +100452,22 @@
     },
     {
       "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Utils\/Extensions\/FileManager+Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 238,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Utils\/Extensions\/FileManager+Extensions.swift",
       "kind": "StringLiteral",
-      "offset": 4182,
+      "offset": 6041,
       "length": 14,
       "value": "\"CCTempImages\""
     },
     {
       "filePath": "\/Users\/builder\/Desktop\/chatcenterui\/ChatCenterUI\/Core\/Utils\/Extensions\/FileManager+Extensions.swift",
       "kind": "StringLiteral",
-      "offset": 4283,
+      "offset": 6142,
       "length": 13,
       "value": "\"CCTempFiles\""
     },
